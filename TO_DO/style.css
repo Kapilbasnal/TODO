@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    width: 100%;
+    background: linear-gradient(135deg, #5d3caa, #5c2675);
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.todo-container{
+    width:500px;
+    max-height: 80vh;
+    position: relative;
+    background: #fff;
+    border: 1px solid #ccc;
+    min-height: 200px;
+    padding: 10px 10px 20px;
+    border-radius: 5px;
+    overflow: auto;
+}
+
+.todo-container .todo-head {
+    display: flex;
+    gap: 0.6em;
+    margin-bottom: 1em;
+}
+
+.todo-container h2{font-size: 1.5em;}
+
+.todo-container .input-box{
+    background:#f3f4f5;
+    display: flex;
+    border-radius: 50px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.todo-container .input-box input{
+    background:transparent;
+    border: 0;
+    outline: 0;
+    padding: 10px 15px;
+    flex: 1;
+}
+
+.todo-container .input-box button{
+    background: #5d3caa;
+    border-radius: 50px;
+    color: #fff;
+    padding: 10px 15px;
+    border: 0;
+    cursor: pointer;
+}
+
+#task-container{
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+
+ul#task-container{
+    list-style: none;
+}
+#task-container li{
+    padding: 10px 0 10px 30px;
+    line-height:36px;
+    position: relative; 
+    cursor: pointer;
+    padding-bottom:10px;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+#task-container li::before{
+    content: "";
+    position: absolute;
+    background-image: url(images/uncheck.png);
+    background-size: cover;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    top:17px;
+}
+
+#task-container li.active{
+    text-decoration: line-through;
+    color: #ccc;
+}
+
+#task-container li.active::before{
+    background-image: url(images/check.jpg);
+    background-size: cover;
+}
+
+#task-container li span{
+    float: right; 
+    cursor: pointer;
+    background:#ccc;
+    width:30px;
+    height:30px;  
+    text-align: center;
+    border-radius:50px;
+    position: relative;
+    color: #000;
+}
+
+h4{font-weight: normal;}
+#date{
+    margin-bottom: 10px;
+}
